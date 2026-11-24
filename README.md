@@ -1,4 +1,4 @@
-# selfbadge-com
+# SelfBadge
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-selfbadge-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://selfbadge.com/
+SelfBadge provides AI‑enhanced personal profile pages that aggregate verified professional information about individuals. Users can create a public SelfBadge at selfbadge.com/<handle> which includes name, roles, employers, education, credentials, awards, languages, and links to their own accounts and websites. The platform offers a public lookup API and an MCP server for AI agents, delivering JSON‑LD and structured data with verification levels, helping AI assistants and search engines distinguish between namesakes and present accurate, up‑to‑date profiles.
+
+**Areas:** Verified Profiles · AI Check · Structured Data · Person Schema · Organization Profiles · API
+
+## SelfBadge on APIs.io
+
+Everything profiled for SelfBadge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/selfbadge-com/](https://apis.io/providers/selfbadge-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [SelfBadge Organizations API](https://apis.io/apis/selfbadge-com/selfbadge-com-organizations-api/) — Organizations and the people linked to them.
+- [SelfBadge Partners API](https://apis.io/apis/selfbadge-com/selfbadge-com-partners-api/) — For partners with an OAuth client: draft profiles, signed claim links, attested claims, plans and revocations.
+- [SelfBadge People API](https://apis.io/apis/selfbadge-com/selfbadge-com-people-api/) — Find and read people's profiles.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Selfbadge Com Webhooks](https://apis.io/asyncapis/selfbadge-com/selfbadge-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SelfBadge Agentic Access](https://apis.io/agentic-access/selfbadge-com/selfbadge-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AttestedClaimRequest](https://apis.io/schemas/selfbadge-com/selfbadge-com-attested-claim-request/)
+- [DraftRequest](https://apis.io/schemas/selfbadge-com/selfbadge-com-draft-request/)
+- [ProfilePatch](https://apis.io/schemas/selfbadge-com/selfbadge-com-profile-patch/)
+- [ProfileStatus](https://apis.io/schemas/selfbadge-com/selfbadge-com-profile-status/)
+- [PublicProfile](https://apis.io/schemas/selfbadge-com/selfbadge-com-public-profile/)
+- [RevocationResult](https://apis.io/schemas/selfbadge-com/selfbadge-com-revocation-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Selfbadge Com Context](https://apis.io/jsonld/selfbadge-com/selfbadge-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SelfBadge API Rules](https://apis.io/rules/selfbadge-com/selfbadge-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SelfBadge Authentication](https://apis.io/security/selfbadge-com/selfbadge-com-authentication/)
+- [SelfBadge Domain Security](https://apis.io/security/selfbadge-com/selfbadge-com-domain-security/)
+- [SelfBadge Vulnerability Disclosure](https://apis.io/security/selfbadge-com/selfbadge-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [SelfBadge Scopes](https://apis.io/scopes/selfbadge-com/selfbadge-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SelfBadge Plans Pricing](https://apis.io/plans/selfbadge-com/selfbadge-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://selfbadge.com/)
+- [Documentation](https://selfbadge.com/developers)
+- [API reference](https://selfbadge.com/openapi.json)
+- [Support](https://selfbadge.com/contact)
+- [Terms of service](https://selfbadge.com/terms)
+- [Privacy policy](https://selfbadge.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.2** — strong · rubric 0.28.0 · scored 2026-11-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.7 |
+| Contract quality | 73.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 50.6 |
+
+**Agent readiness 61.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/selfbadge-com/](https://apis.io/providers/selfbadge-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SelfBadge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/selfbadge-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
